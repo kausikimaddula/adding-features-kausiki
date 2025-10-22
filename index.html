@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Adding Features — Persisted Dark Mode</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>Adding Features — Demo Project</h1>
+        <div class="controls">
+          <label class="toggle" title="Toggle dark / light theme">
+            <input id="themeToggle" type="checkbox" aria-label="Toggle dark mode">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h2>Persisted Dark Mode (Quick Win)</h2>
+        <p class="lead">A high-impact, low-effort improvement: a theme toggle that remembers your preference across visits.</p>
+        <div class="preview">
+          <p>This page demonstrates the new feature. Toggle the switch in the header to change themes. Your choice is saved.</p>
+        </div>
+      </section>
+
+      <section id="docs" class="docs">
+        <h3>Feature Specification</h3>
+        <p><strong>Feature:</strong> Persisted dark mode with CSS variables and localStorage.</p>
+        <ul>
+          <li>Impact: Improves accessibility and comfort for users.</li>
+          <li>Effort: Small — single JS file and a few CSS variables.</li>
+          <li>Behavior: Toggle updates document theme and saves choice in <code>localStorage</code>. Defaults to system preference.</li>
+        </ul>
+
+        <h3>AI Prompt Log (examples)</h3>
+        <details>
+          <summary>Click to expand prompt log</summary>
+          <ol>
+            <li><strong>Prompt:</strong> "Add a persisted dark mode toggle using CSS variables and localStorage. Make it accessible."</li>
+            <li><strong>AI Response (summary):</strong> Provided HTML/CSS/JS with a toggle input, CSS variables for themes, and JS to read/write localStorage and respect prefers-color-scheme.</li>
+          </ol>
+        </details>
+
+        <h3>User Testing Plan</h3>
+        <p>Run a quick moderated test with at least 3 users. Capture these fields for each user:</p>
+        <ol>
+          <li>Name (or anonymized id)</li>
+          <li>Task: Toggle theme and reload page — did the preference persist?</li>
+          <li>Success (yes/no) and notes</li>
+          <li>Screenshots (attach separately)</li>
+        </ol>
+
+        <h3>Reflection & Notes</h3>
+        <p>Keep this area for short notes about learnings, accessibility, and follow-ups.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>New feature: Persisted Dark Mode — clearly indicated in the header toggle.</small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
